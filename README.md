@@ -31,7 +31,7 @@ npm install -g mongodb36-mcp-server
 ### Install from source
 
 ```bash
-git clone https://github.com/yourusername/mongodb36-mcp-server.git
+git clone https://github.com/linzi007/mongodb36-mcp-server.git
 cd mongodb36-mcp-server
 npm install
 chmod +x index.js
@@ -305,9 +305,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- 📖 [Documentation](https://github.com/yourusername/mongodb36-mcp-server)
-- 🐛 [Issue Tracker](https://github.com/yourusername/mongodb36-mcp-server/issues)
-- 💬 [Discussions](https://github.com/yourusername/mongodb36-mcp-server/discussions)
+- 📖 [Documentation](https://github.com/linzi007/mongodb36-mcp-server)
+- 🐛 [Issue Tracker](https://github.com/linzi007/mongodb36-mcp-server/issues)
+- 💬 [Discussions](https://github.com/linzi007/mongodb36-mcp-server/discussions)
 
 ## Related Projects
 

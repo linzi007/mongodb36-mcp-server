@@ -20,16 +20,16 @@
     "database",
     "server"
   ],
-  "author": "Your Name",
+  "author": "linzi007",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/mongodb36-mcp-server.git"
+    "url": "https://github.com/linzi007/mongodb36-mcp-server.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/mongodb36-mcp-server/issues"
+    "url": "https://github.com/linzi007/mongodb36-mcp-server/issues"
   },
-  "homepage": "https://github.com/yourusername/mongodb36-mcp-server#readme",
+  "homepage": "https://github.com/linzi007/mongodb36-mcp-server#readme",
   "engines": {
     "node": ">=14.0.0"
   },
