@@ -78,12 +78,48 @@ Add this server to your Claude Desktop configuration file:
 
 **Windows:** `%APPDATA%\Claude\claude_desktop_config.json`
 
+#### Option 1: Using npx (Recommended - if published to npm)
+
+```json
+{
+  "mcpServers": {
+    "mongodb": {
+      "command": "npx",
+      "args": ["-y", "mongodb36-mcp-server"],
+      "env": {
+        "MONGODB_CONNECTION_STRING": "mongodb://localhost:27017",
+        "MONGODB_DB_NAME": "myDatabase"
+      }
+    }
+  }
+}
+```
+
+#### Option 2: Using local installation
+
 ```json
 {
   "mcpServers": {
     "mongodb": {
       "command": "node",
-      "args": ["/path/to/mongodb36-mcp-server/index.js"],
+      "args": ["/absolute/path/to/mongodb36-mcp-server/index.js"],
+      "env": {
+        "MONGODB_CONNECTION_STRING": "mongodb://localhost:27017",
+        "MONGODB_DB_NAME": "myDatabase"
+      }
+    }
+  }
+}
+```
+
+#### Option 3: Using GitHub repository directly
+
+```json
+{
+  "mcpServers": {
+    "mongodb": {
+      "command": "npx",
+      "args": ["-y", "github:linzi007/mongodb36-mcp-server"],
       "env": {
         "MONGODB_CONNECTION_STRING": "mongodb://localhost:27017",
         "MONGODB_DB_NAME": "myDatabase"

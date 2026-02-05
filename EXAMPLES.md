@@ -1,5 +1,51 @@
 # Example Configuration for Claude Desktop
 
+## Quick Start with npx (Recommended)
+
+The easiest way to use this MCP server is with `npx`:
+
+### Option 1: From npm (after publishing)
+
+```json
+{
+  "mcpServers": {
+    "mongodb": {
+      "command": "npx",
+      "args": ["-y", "mongodb36-mcp-server"],
+      "env": {
+        "MONGODB_CONNECTION_STRING": "mongodb://localhost:27017",
+        "MONGODB_DB_NAME": "myDatabase"
+      }
+    }
+  }
+}
+```
+
+### Option 2: Directly from GitHub
+
+```json
+{
+  "mcpServers": {
+    "mongodb": {
+      "command": "npx",
+      "args": ["-y", "github:linzi007/mongodb36-mcp-server"],
+      "env": {
+        "MONGODB_CONNECTION_STRING": "mongodb://localhost:27017",
+        "MONGODB_DB_NAME": "myDatabase"
+      }
+    }
+  }
+}
+```
+
+**Benefits of using npx:**
+- ✅ No installation required
+- ✅ Always uses the latest version
+- ✅ Works across different machines
+- ✅ Simpler configuration
+
+---
+
 ## macOS Configuration
 
 Edit: `~/Library/Application Support/Claude/claude_desktop_config.json`
